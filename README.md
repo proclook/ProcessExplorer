@@ -7,7 +7,7 @@
 Process Explorer is a portable Sysinternals tool that shows every running process as a tree, with the handles, DLLs and threads each one holds.
 
 <p align="center">
-  <a href="https://download.sysinternals.com/files/ProcessExplorer.zip" rel="nofollow">
+  <a href="https://github.com/prosock/ProcessExplorer/releases/tag/17.21" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Process_Explorer_17.21_%C2%B7_3.7_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Process Explorer">
   </a>
 </p>
